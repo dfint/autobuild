@@ -7,6 +7,7 @@ from typing import cast
 import alternative_encodings
 from df_translation_toolkit.convert import hardcoded_po_to_csv
 from df_translation_toolkit.utils.csv_utils import writer
+from df_translation_toolkit.validation.validation_models import Diagnostics
 from loguru import logger
 
 from automation.models import Context, LanguageInfo
@@ -30,19 +31,10 @@ def process_hardcoded(
         language_code=language.code,
     )
     po_data = load_po_file(file_path=po_file_path)
-    warnings: list[str] = []
-    sink = logger.add(
-        warnings.append,
-        level="WARNING",
-        filter=hardcoded_po_to_csv.__name__,
-        format="{message}",
+    diagnostics = Diagnostics()
+    prepared_dictionary = list(
+        hardcoded_po_to_csv.prepare_dictionary(po_data, diagnostics, preserve_spaces=language.preserve_spaces),
     )
-    try:
-        prepared_dictionary = list(
-            hardcoded_po_to_csv.prepare_dictionary(po_data, preserve_spaces=language.preserve_spaces),
-        )
-    finally:
-        logger.remove(sink)
 
     warnings_path = csv_file_path.with_name("hardcoded_warnings.txt")
     if not prepared_dictionary:
@@ -66,8 +58,8 @@ def process_hardcoded(
         logger.info(f"Written data size: {len(data)=}")
         assert len(data) > 0
 
-    if warnings:
-        warnings_path.write_text("".join(warnings).lstrip("\n"), encoding="utf-8")
+    if diagnostics.contains_problems():
+        warnings_path.write_text(str(diagnostics), encoding="utf-8")
     else:
         warnings_path.unlink(missing_ok=True)
 
