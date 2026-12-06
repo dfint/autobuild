@@ -9,12 +9,14 @@ app = typer.Typer()
 
 
 @app.command()
-def main(
+def main(  # noqa: PLR0913
     working_directory: Path,
     language_name: str,
     language_code: str,
     encoding: str,
     project: str = "dwarf-fortress-steam",
+    *,
+    preserve_spaces: bool = False,
 ) -> None:
     context = Context(
         config=Config(source=SourceInfo(project=project), languages=[]),
@@ -25,6 +27,7 @@ def main(
         name=language_name,
         code=language_code,
         encoding=encoding,
+        preserve_spaces=preserve_spaces,
     )
     process(language_info, context)
 

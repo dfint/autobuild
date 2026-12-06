@@ -10,9 +10,11 @@ It contains four directories: `csv`, `csv_with_objects`, `csv_objects`, and `csv
 
 Also, next to csv files in the `csv_with_objects` and `csv_objects` directories there are files with lists of errors found while processing the `objects.po` resource file.
 
+Set `preserve_spaces` to `true` for a language in [config.json](config.json) to keep the spacing of `hardcoded_steam` translations. Whitespace characters that the output encoding cannot represent are written as ASCII spaces, one per character. Spacing warnings are written to `csv/<language>/hardcoded_warnings.txt`.
+
 To download a file you need to open it (click on it in the file list), then click on "Download raw file" icon button in the top right area of the file area.
 
-Files are encoded in encodings specified in [config.yaml](config.yaml). For some of the languages the encoding is set to utf-8 (even though utf-8 is not supported by df-steam-hook), just to do at least some automation for these languages.
+Files are encoded in encodings specified in [config.json](config.json). For some of the languages the encoding is set to utf-8 (even though utf-8 is not supported by df-steam-hook), just to do at least some automation for these languages.
 
 ### Adding languages to autobuild
 

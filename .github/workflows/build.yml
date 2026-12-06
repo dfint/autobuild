@@ -106,7 +106,8 @@ jobs:
       - name: Process po files
         run: |
           cd automation
-          poe process_one_language ../ "${{ matrix.name }}" "${{ matrix.code }}" "${{ matrix.encoding }}"
+          poe process_one_language ../ "${{ matrix.name }}" "${{ matrix.code }}" "${{ matrix.encoding }}" \
+            --${{ matrix.preserve_spaces && 'preserve-spaces' || 'no-preserve-spaces' }}
 
       - name: Upload csv artifact
         uses: actions/upload-artifact@v7
