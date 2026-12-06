@@ -7,6 +7,7 @@ class LanguageInfo(BaseModel):
     name: str
     code: str
     encoding: str
+    preserve_spaces: bool = False
 
 
 class SourceInfo(BaseModel):
