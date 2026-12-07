@@ -88,12 +88,14 @@
         {
             "name": "Russian (cp1251)",
             "code": "ru",
-            "encoding": "cp1251"
+            "encoding": "cp1251",
+            "preserve_spaces": true
         },
         {
             "name": "Russian",
             "code": "ru",
-            "encoding": "cp866"
+            "encoding": "cp866",
+            "preserve_spaces": true
         },
         {
             "name": "Spanish",
