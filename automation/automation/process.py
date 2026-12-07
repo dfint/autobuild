@@ -6,6 +6,7 @@ from automation.models import Context, LanguageInfo
 from automation.process_hardcoded import process_hardcoded
 from automation.process_lua import process_lua, process_lua_only
 from automation.process_objects import process_objects, process_objects_only
+from automation.process_text_set import process_text_set_only
 from automation.process_utils import (
     temporary_csv_path,
     validate_language_name,
@@ -63,3 +64,4 @@ def process(language: LanguageInfo, context: Context) -> None:
 
     logger.info(f"{with_objects_csv_file_path.relative_to(context.working_directory)} written")
     process_lua_only(language, context)
+    process_text_set_only(language, context)
