@@ -10,6 +10,8 @@ It contains four directories: `csv`, `csv_with_objects`, `csv_objects`, and `csv
 
 Also, next to csv files in the `csv_with_objects` and `csv_objects` directories there are files with lists of errors found while processing the `objects.po` resource file.
 
+In `csv_objects`, the source and translation columns contain complete RAW tags, including the surrounding brackets. The context column identifies the object that owns the tag.
+
 Set `preserve_spaces` to `true` for a language in [config.json](config.json) to skip leading and trailing space corrections for `hardcoded_steam` translations. The toolkit still normalizes Unicode characters. Spacing warnings are written to `csv/<language>/hardcoded_warnings.txt`.
 
 To download a file you need to open it (click on it in the file list), then click on "Download raw file" icon button in the top right area of the file area.

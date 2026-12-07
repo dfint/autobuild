@@ -6,7 +6,7 @@ from typing import cast
 
 import alternative_encodings
 import typer
-from df_translation_toolkit.convert import objects_po_to_csv
+from df_translation_toolkit.convert import objects_po_to_csv, objects_po_to_mo
 from df_translation_toolkit.utils.csv_utils import writer
 from df_translation_toolkit.validation.validation_models import Diagnostics
 from loguru import logger
@@ -108,9 +108,9 @@ def process_objects_with_context(
     diagnostics = Diagnostics()
     filtered_dictionary: dict[tuple[str, str], str] = {}
     for original, object_context, translation in po_data:
-        prepared_entries = objects_po_to_csv.prepare_dictionary([(original, translation)], diagnostics)
-        for source, prepared_translation in prepared_entries:
-            filtered_dictionary[source, object_context] = prepared_translation
+        prepared_translation = objects_po_to_mo.translate_tag_string(original, translation, diagnostics)
+        if prepared_translation:
+            filtered_dictionary[original, object_context] = prepared_translation
 
     if diagnostics.contains_problems():
         with errors_file_path.open("w", encoding="utf-8") as errors_file:
