@@ -1,0 +1,2577 @@
+Problematic pair: "'s acceptance of ", ' принятие '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'is never moved by the emotions of others', 'не реагирует на чужие эмоции '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'as a former slave of', 'как бывший раб '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Crafting in the base game is limited to constructing a stone axe necessary to fell trees.  You can pick up few rocks and a tree branch to get started.  ', 'Изготовление в базовой игре ограничено созданием каменного топора, необходимого для рубки деревьев.  Для начала достаточно собрать несколько камней и ветку дерева. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Mid-', 'середина '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "'s onslaught", ' натиск'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: "'s location", ' местоположение'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'd strongly favored', ' очень желательно'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: ' to live a life of adventure', ', чтобы жить жизнью полной приключений'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'tetrachord', ' тетрахорд'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: '  Effective pressure to comply came from co-conspirators surrounding ', ' Эффективное давление для соблюдения со стороны соучастников, окружающих '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'the departure of', 'изгнание '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Make sure your parameters and presets can support mid-elevation, low-to-mid rainfall, high drainage, non-freezing areas.  ', 'Убедитесь, что поддерживаются средние высоты, низкое или среднее количество осадков, высокий дренаж,незамерзающие области. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'the belief of', 'вера '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Pitches are densely packed in clusters as music moves from chord to chord.  ', 'Высоты нот близко расположены в созвучиях, когда музыка переходит от аккорда к аккорду. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' which was said to permeate ', ', которая, как говорят, пронизывает '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'The instrument has flue pipes and reed pipes.  ', 'Инструмент имеет лабиальные и духовые трубки. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'It is a', 'Это - '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Here you can interact with the objects you are carrying.  Items can be dropped, worn, eaten, thrown, named, etc.  The icon tooltips describe your options for each item.  ', 'Здесь вы можете взаимодействовать с объектами, которые несёте с собой. Предметы можно выбрасывать, надевать, есть, бросать, называть и так далее. Всплывающие подсказки над значками описывают возможные способы взаимодействия с каждым предметом. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'fighting!', ' сражается!'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: "'s presence in ", ' присутствии в '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'Noted villain', 'Знаменитый злодей '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Acknowledge lack of euphoria', 'Признать недостаток эйфории '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'ambush of', 'засада '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'A single note in the fundamental scale is named.  ', 'Одно нота в основной тональности имеет собственное имя. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'was imprisoned by', 'был заключён в тюрьму '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' bundles of', ' пучки '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'match notes and syllables', 'соответствие нот и слогов '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Request free room', 'Запросить свободную комнату '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' yet it ', ', хотя  '
+Problems:
+ Warning: Leading whitespace differs
+ Warning: Trailing whitespace differs
+
+Problematic pair: '  I will settle this my way.', ' Я останусь при своём мнении.'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: ' to find a relative', ', чтобы найти родственника'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'The instrument has flue pipes and both single reed and free reed pipes.  ', 'Инструмент имеет лабиальные и трубки с одинарными и двойными свободными язычками. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'being unafraid in the moment', 'не боясь в тот момент '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: '-and-a-half', ' с половиной'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: ', artists should ', ' артисты должны '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: '                --> Ambitious', '             -> Амбициозность'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'the escape of', 'побег '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'cornering of', 'окружение '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'I love raunchy poetry!', 'Я люблю похотливую поэзию! '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' strings.  ', ' струны. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'mixed with', 'смешан с '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Some surfaces like walls can be also climbed, but these require climbing skill to hold reliably.  ', 'На некоторые поверхности, такие как стены, тоже можно взбираться, но для этого требуется навык лазания, чтобы держаться надежно. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'This is the wrestling menu.  Here you can grab creatures and then execute a variety of wrestling moves.  You can also initiate defensive actions here.  ', 'Это меню борьбы. Здесь вы можете схватить существ и выполнить различные приёмы борьбы.  Также можно выполнять оборонительные действия. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "'s mandate has ended.", ' поручение окончено.'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: "'s mandates have ended.", ' поручения закончились.'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: '                  --> Dutiful', '                 -> Послушный'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: ' in an undedicated temple', ' в храме посвященном '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'being flayed', ' освежёвываются'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'are ', ' '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: ' and even forget', ' и даже забываете '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'the end of the imprisonment of', 'конец лишения свободы '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'All of the pipes are single reed.  ', 'Все трубки являются одинарными тростями. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'stopped being the father of', 'перестал быть отцом '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'the end of the former membership of', 'окончание бывшего членства '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' Winter', ' Зима '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' since ', ', так как '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'After a scale is constructed, notes are named according to degree.  ', 'После построения тональности ноты получают имена в зависимости от их ступени. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'is at a free tempo', ' в свободном темпе'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: '  Get away from me!', ' Отвали от меня!'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'It was fantastic.', 'Это просто фантастика. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: '              --> Intemperate', '            -> Нетерпеливость'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: "'s surprised, ", ' удивлён, '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'Cull dead units at', 'Забывать покойников после '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'The form guides poets during improvised performances.  ', 'Форма направляет поэтов в импровизационных выступлениях. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'd slightly favored', ' немного желательно'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: ' into', ' в '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'dozens of', 'десятки '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'as a citizen of', 'в качестве гражданина '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "'s sitting down", ' садится'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: "The poet!  It's such an honor to have you here.", 'Вот это поэт! Знаете, это такая честь видеть вас здесь! '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Despite some minor reservations...  ', 'Несмотря на некоторые ограничения... '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' here.  ', '.  '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'confrontation of', 'противостояние '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Release small creature', 'Отпустить мелкое существо '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "Compositions take more time, and you'll pass through a period of time similar to sleeping, resting, and traveling.  ", 'Создание произведений требует больше времени, и вы будете проходить через длительные периоды, схожие с теми, что бывают во время сна, отдыха и путешествий. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'rapid runs', 'быстрые рывки '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'It is good to finally meet you!  ', 'Как славно наконец-то встретить вас! '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'in', 'в '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' have been known to hunt out there.', ', как известно, охотятся там.'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: ' to trade.', ', чтобы торговать.'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'dislikes receiving advice, preferring to keep ', 'не любит получать советы, предпочитая полагаться на  '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Wrestling involves specific attacking body parts and specific target body parts.  ', 'Борьба включает в себя специфические атакующие и целевые части тела. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'mid', 'середине '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' is characteristic of the form.  ', ' характеризует этот жанр. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'and more by talking to the other inhabitants you find in the world.  ', 'вы можете получить задания, попутчиков, информацию, и многое другое. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Capital', 'Столица '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "'s annoyed, ", ' раздражён, '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: "'s cessation of tribute to ", ' отказ от выплаты дани '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: ' is mangled beyond recognition.  ', ' изуродован до неузнаваемости. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "'s been surprised", ' был удивлён'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: '  I am a little confused.', ' Я слегка запутался.'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'surprising of', 'удивление '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'There used to be writing on the item.  ', 'Раньше здесь что-то было написано. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'This is the attack menu.  Here you can strike creatures with an item or body part, or you can initiate a dodge or parry movement.  ', 'Это меню атаки.  Здесь вы можете нанести удар существу с помощью предмета или части тела, или начать движение для уклонения или парирования. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'am ', ' - '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'escaped from the prisons of', 'бежал из тюрьмы '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "In this part of the poem, the end rhymes don't need to match perfectly.  ", 'В этой части поэмы конечные рифмы не требуют идеального соответствия. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'became the master of', 'стал мастером '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Assigned', 'Назначений '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Imported Wealth:', 'Импортировано:  '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "'s fire", ' пламенем'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: ' in becoming a permanent part of the living world', ', становясь постоянной мира смертных,'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'The hold menu also allows you to lead and mount pets.  You can claim stray animals as pets here too.  To name your new pets, use the talk menu.  ', 'Меню захвата также позволяет вести и оседлать домашних животных.  Вы можете также взять бродячих животных в качестве питомцев.  Чтобы дать имя питомцам, используйте меню разговора. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' Autumn', ' Осень '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'I hate self-absorbed poetry.', 'Я ненавижу самопоглощающую поэзию. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "As a rule throughout the poem, the end rhymes don't generally match perfectly.  ", 'Как правило, во всей поэме конечные рифмы обычно не совпадают идеально. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'gigantic', ' гигантский'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: "'s trying to remember something", ' пытается что-то вспомнить'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: ' to view your log.  Your character generally starts with a variety of local knowledge, including a few places to have an adventure.  ', ', чтобы просмотреть журнал.  Ваш персонаж с самого начала знаком с окружающей местностью, в том числе он знает о местах, куда можно отправиться на поиски приключений. '
+Problems:
+ Warning: Leading whitespace differs
+ Warning: Trailing whitespace differs
+
+Problematic pair: "For this reason, it's important to obtain better equipment when you can.  ", 'Поэтому при возможности важно получать лучшее снаряжение. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: '  However, the ', ' Однако, '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: ' out of', ' из '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'the status of', 'статус '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'The form guides dancers during improvised performances.  ', 'Форма ведёт танцоров во время импровизированных выступлений. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: '       --> Excitement-seeking', '      -> Ищет острых ощущений'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: '  And what a wind!', ' Вот это ветрище!'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'Pitch can also be altered by pedals.  ', 'Тон также можно изменять при помощи педалей. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Meeting Location Building', 'Место встречи строится '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' the fundamental dance move.  ', ' основное движение танца. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'from the slavery of', 'от рабства '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "'s lack of possession of ", ' недостаток овладения '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'Jealousy', ' зависти'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'The work has a single chapter.  ', 'Работа состоит из одной главы. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'stopped being the mother of', 'перестала быть матерью '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Be warned that shooting a projectile currently has a long recovery time, so you may be subject to attack after you fire.  ', 'Имейте в виду, что стрельба снарядом в настоящее время имеет длительное время восстановления, так что вы можете подвергнуться атаке после выстрела. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: '    --> Emotionally obsessive', '   -> Эмоционально навязчивый'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'stopped traveling with', 'прекратил путешествие с '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "'s possession of ", ' овладение '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'If you obtain any magical powers during your adventure, you will find them in this menu.  ', 'Если во время приключения вы получите магические способности, они будут отображаться в этом меню. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'plays rapid runs', 'играет быстрые рывки '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: '  It started at ', ' Оно началось в '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'You have', 'Вы '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'plucked.  ', 'дёрнуть. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'd favored', ' желательно'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'kick', 'пинок '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "'s excited", ' возбуждён'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'the loss of status of', 'потеря статуса '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'This artwork is a', 'Это произведение искусства - '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: '  A need for [C:6:0:1]', ' Потребность в [C:6:0:1]'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'Nest box claimed by', 'Гнездо занято '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "The game is open-ended and you can do whatever you choose.  If you'd like a goal, try to join a village hearth and improve your reputation. ", 'В Dwarf Fortress нет концовок, вы можете делать все, что вам заблагорассудится.  Если вам нужна цель, то попробуйте присоединиться к деревенской общине и улучшить вашу репутацию.  '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' talks to inanimate objects when there is a lull in the conversation', ' во время паузы в разговоре говорит с неодушевлёнными предметами '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'collaborated to create', 'участвовал в создании '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "'s surprised", ' удивлён'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: '-bound ', ' переплетённая '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'Attempted to appeal', 'Попытался апеллировать '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'from the prisons of', 'из тюрем '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: '  The ', '  '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "'s corpse", ' трупов'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'Preferred notes in the fundamental scale are named.  ', 'Предпочтительные ноты в основной тональности имеют собственные имена. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'The instrument produces a complex sound that cannot be said to be of a single pitch.  ', 'Инструмент издаёт сложный звук, в котором нельзя выделить конкретного тона. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "'s angry", ' злится'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: ' divided into ', ', разделёнными на '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: ' string by stopping it against the neck.  ', ' струны, останавливая её напротив грифа. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' from the side', ' сбоку '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Custom settings', '  Настроить'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: '  You are a', '  Вы - '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "Moving quickly costs energy.  You'll begin to move slowly or even collapse if you sprint for too long.  ", 'Быстрое движение расходует энергию.  Если вы будете долго быстро бежать, то через какое-то время начнёте замедляться или даже упадёте. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'I prefer more weighty subject matter myself.', 'Я предпочитаю более тяжелый предмет для себя. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: '  Our hopes travel with you.', ' Вы - наша надежда.'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: '  The support of ', ' Поддержка '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: "  I'm returning on my own.", ' Я возвращаюсь один.'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'the marriage of', 'брак '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'rd', 'е '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: '  The task was made ', ' Задача была выполнена '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'is ', ' '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'that great fortresses might be raised and tested in siege', ' эти великие крепости могли вырасти и проверить себя в осаде'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'Here you can travel great distances without having to move in the local mode.  You still become thirsty, hungry, and drowsy while traveling.  ', 'Здесь вы можете путешествовать на большие расстояния, без необходимости двигаться в локальном режиме.  Вы всё равно будете испытывать жажду, голод и сонливость во время путешествия. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' to become a ', ', чтобы стать '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'with flecks of', 'с пятнами '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'thought of as two disjoint chords drawn from the fundamental division of the perfect fourth', 'представляет собой два несвязанных аккорда, оттянутые из фундаментального подразделения прекрасной четверти '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'If the fallen logs are accessible, everyone will help store them in the [C:6:0:0]Stockpile[C:7:0:0].  ', 'Если упавшие бревна доступны, любой житель сможет переместить их на [C:6:0:0]Склад[C:7:0:0]. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'construction of a grotesque pillar from', 'возведение гротескного столба из '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "  I'm giving up on this hopeless venture.", ' Я бросаю это безнадёжное дело.'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: ' into the area around', ' в районе '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Appealed', 'Апеллировал '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Start new game in existing world', ' Новая игра в существующем мире'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'The rules of the form are applied by poets to produce individual poems which can be recited.  ', 'Правила этой формы применяются поэтами для создания отдельных поэтических произведений, которые могут быть продекламированы. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'If you climb atop certain large branches, you can walk on them freely.  ', 'Если забраться на большие ветки, то можно свободно ходить по ним. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'I am honored to be in your presence.  ', 'Находиться рядом с вами - честь для меня. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' and assumed control', ' и захватил '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'attack', 'атакуете '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "'s demand for tribute", ' требование дани'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'a recital of', 'декламация '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'All of the pipes are free reed.  ', 'Все трубки являются свободными тростями. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ', a seasoned commander', ' - закаленный командир'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: ' voice uses its entire range.  ', ' голос использует весь свой диапазон. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'ceased being the apprentice of', 'перестал быть учеником '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'After a scale is constructed, the root note of chords are named.  ', 'После построения тональности, тоники аккордов получают собственные имена. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'as the parent of', 'как родитель '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'running with', 'бежит с '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: '  Save us from this ', ' Спасите нас от этого '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: "'s bored, ", ' скучает, '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'is a', ' '
+Problems:
+ Warning: Leading whitespace differs
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Tavern keeper!  ', 'Трактирщик! '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: '  The defenders hired ', ' Защитники наняли '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'Treatment', 'Лечение '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Only one pitch is ever played at a time.  ', 'За один раз играется нота только одного тона. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Vacant position', 'Вакантная должность '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'hunting.', ' охотится.'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: ' throughout the form.  ', ' во всём произведнии. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'to the ', ' к '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: ' bowl is attached to the neck to provide additional overtones.  ', ' чаша прикреплена к грифу для получения дополнительных обертонов. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Autosave frequency', 'Частота автосохранений '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' constant accompaniment.  ', ' постоянный аккомпанимент '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Display Furniture', 'Показать Мебель '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: '  Allies surrounding ', ' Союзники окружают '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: ' appears to acquiesce.', ', похоже, соглашается.'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: ' pitch.  ', ' тона. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "'s abandonment", ' исход'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: "'s claim", ' требование'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: ' in which the former emerged victorious', ', в которой первый вышел победителем'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'does not care about fairness', 'не заботится о честности '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'The instrument has flue pipes and free reed pipes.  ', 'Инструмент имеет лабиальные и свободные язычковые трубки. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Peddler', 'Разносчик '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' sees these tendencies as an impediment to the quest for power', ' считает эти склонности препятствием на пути к силе '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' whose adherents worship ', ', чьи последователи поклоняются '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'This is a bundle of', 'Это пучок '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: '  Your status as a major land has attracted much more trade than usual.', ' Ваш статус великих земель привлёк гораздо больше торговцев, чем обычно.'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: '  Beware!  It it said that only ', ' Будьте осторожны! Говорят, что только '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: '  Enjoy the hunt!', ' Удачной охоты!'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'happening upon', 'случайная встреча с '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Tuning is possible with adjustable bridges.  ', 'Настройка выполняется при помощи смещения порожков. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "'s Shop", ' мастерская'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'withering away', ' угасают'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'being mutilated', ' изувечиваются'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'unnaturally contorted', ' неестественно искривлены'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'Histories of ', 'Истории о'
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'as the child of', 'как ребёнок '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Make sure your parameters and presets can support mid-elevation, high rainfall, high drainage, non-freezing areas.  ', 'Убедитесь, что поддерживаются средние высоты, большое количество осадков, высокий дренаж, незамерзающие области.    '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'to cry on somebody in charge', 'плакаться кому-нибудь  '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'visit of merchants', ' посещение торговцев'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: "'s Workshop", ' мастерская'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'Tuning is accomplished by adjusting the tension of the head.  ', 'Настройка выполняется путем регулирования натяжения головки. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'the new obsession of', 'новая навязчивая идея о '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: '  They have a ', ' У них есть '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'The army is commanded by ', 'Армия под командованием  '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'The music is broadly layered with chords spanning the range.  ', 'Музыка наполнена аккордами, охватывающими весь диапазон. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "Ignoring that I don't quite concur...  ", 'Несмотря на то, что я не полностью согласен... '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'as a former prisoner of', 'как бывший узник '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'you will need to unretire the fort to play', 'но вам нужно будет вернуться в крепость, '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'the end of the former mercenary status of', 'окончание бывшего наёмничества '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'n ardent', ' горячий'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: '  It is a valuable treasure to us.', ' Для нас это сокровище.'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: ' was not found, using first tissue instead', ' не найдено, используется первая попавшаяся ткань '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' a composition of', ' композиция '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "'s nervous, ", ' нервничает, '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: "My talented bard!  It's such an honor to have you here.", 'Какой талантливый бард! Для нас честь видеть вас тут! '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ', struck down by ', ', убит  '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: '  Seek your foe in the ', ' Вы найдёте вашего врага в '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'Who are these mealy-mouthed cowards trying to impress?', ' Кто эти лживые трусы, пытающиеся произвести впечатление?'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'Tuning is also possible using small levers.  ', 'Настройка также возможна при помощи рычажков. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ', they', ', они '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "'s relationship with ", ' отношения с '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: "  I can only rest when I've brought the prize safely to ", ' Я могу успокоиться только тогда, когда доставлю приз в целости и сохранности в '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: ' line.  ', ' строка. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'come monstrous siege engineers', ' прибыли чудовищные осадные инженеры'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'Really retire?  The world will be saved but', 'Оставить крепость?  Мир будет сохранен, '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "'s presence", ' присутствие'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'an ', ' '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'Infamous villain', 'Печально известный злодей '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' to interact with nearby objects and environmental features.  In particular, this is an easy way to pick things up. ', ', чтобы взаимодействовать с ближайшими объектами или окружением.  Например, это простой способ подобрать предмет. '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: ' had unfolded differently?"  ', ' был абсолютно другим?" '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "[C:6:0:1]Furniture[C:7:0:0] created at the [C:6:0:0]Carpenter's Workshop[C:7:0:0] usually takes one [C:6:0:1]Wood[C:7:0:0] to build.  Add a task and make a [C:6:0:1]Bed[C:7:0:0].  ", 'Для изготовления [C:6:0:1]Мебели[C:7:0:0] в [C:6:0:0]Мастерской плотника[C:7:0:0] обычно требуется только [C:6:0:1]Древесина[C:7:0:0].  Добавьте задание на изготовление [C:6:0:1]Кровати[C:7:0:0]. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Click the add button, and click two corners of a rectangle somewhere safe ', 'Нажмите кнопку создания склада и кликните по двум углам прямоугольной зоны в любом безопасном месте.  '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'The patterns are to be played over the same period of time, concluding together regardless of beat number.  ', 'Узоры должны играться за тот же самый промежуток времени, завершаясь вместе, независимо от числа удара. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' chapters.  ', ' главы. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "'s nervous", ' нервничает'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'Interrupted by ', 'Был  прерван   '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' keyboard.  ', ' клавиатура. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'attacks', 'атакует '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: '  Your status as a minor land has attracted a bit more trade than usual.', ' Ваш статус малых земель привлёк чуть больше торговцев, чем обычно.'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'is', ' '
+Problems:
+ Warning: Leading whitespace differs
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'the ghost of a pet', 'призрак питомца '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "You can jump while climbing, and you can also release your hold.  In these ways, you might reach areas you can't otherwise reach.  ", 'Вы можете прыгать, пока взбираетесь, а также отпустить захват.  Так вы сможете достичь мест, куда иначе не попасть. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'The instrument has a', 'Инструмент может издавать звуки в диапазоне '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'became the owner of', 'стал владельцем '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'and they cannot be controlled directly.  Some followers leave when their task is completed, while others will stay until they are asked to leave.  ', 'и не могут контролироваться напрямую.  Некоторые попутчики покидают вас, когда их задание завершено, другие будут с вами, пока вы их не попросите уйти. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'If a gait has two numbers, the first number is the starting speed for the gait, and the second is the maximum speed.  ', 'Если для походки указаны два числа, первое число - это начальная скорость, а второе - максимальная скорость. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'the end of the apprenticeship of', 'конец ученичества '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' bellows to send air over interior reeds.  ', ' мехи для подачи воздуха через внутреннюю голосовую планку. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: '  It is rumored that the dead rise and stalk the living!', ' Ходят слухи, что мёртвые поднялись из могил и преследуют живых!'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: '  It is said that ', ' Говорят, что '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: ' for ignoring your hubris.  ', ' за игнорирование вашего высокомерия. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'strikes', 'бьёт '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'drinking water without a well', ' питья воды не из колодца'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: '  Not that it matters, as the seat of ', ' Хотя это не так уж важно, как место '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: ' occasionally plucked.  ', ' случайные щипки. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'As stated above, they are to be played in polyrhythm.  ', 'Как сказано выше, они должны играться в полиритме. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'thought of as joined chords spanning a perfect fifth and a perfect fourth', 'представляет собой соединённые аккорды, охватывающие чистую квинту и чистую кварту. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "'s bored", ' скучает'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'This passage features only melodic tones and intervals.  ', 'Пассаж использует только мелодические тона и интервалы. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: '  After being interrogated', ' После допроса'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'made peace with', 'заключил мир с '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'defeated hf', ' побеждённый hf'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'relocation of', 'перемещение '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'About DF', ' Об игре'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'matches notes and syllables', 'соответствие нот и слогов '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: '  The need for my task seems to have passed.', ' Моё задание уже не актуально.'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: "'s absence from ", ' отсутствии у '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'to place your pile.  [C:6:0:0]Stockpiles[C:7:0:0] can be placed both on the surface and underground.  ', '[C:6:0:0]Склады[C:7:0:0] можно размещать как на поверхности, так и под землей. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'make a counteroffer if your offer is almost acceptable.  ', 'Торговец может сделать встречное предложение, если ваше предложение почти его удовлетворяет. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ', fitted with free reeds.  ', ' с установленными язычками '
+Problems:
+ Warning: Leading whitespace differs
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'You can strike, wrestle, or shoot to engage in combat.  You can also throw objects in your inventory.  ', 'Вы можете наносить удары, бороться или стрелять, чтобы вступить в бой. Вы также можете бросать предметы из своего инвентаря. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: '[B]The rhythm system is fundamentally polymetric.  There are always multiple rhythm lines, and the beats are always played together, even if one rhythm line completes (and then repeats) before the other is finished.  The rhythm lines are thought of as one, without a primary-subordinate relationship, though individual lines can be named.  ', '[B]Основа ритмической системы полиметрическая. Используются разнообразные ритмические рисунки и музыкальные размеры. Такты всегда играются вместе, даже если один из них заканчивается (и затем повторяется), прежде чем другой будет закончен. Ритмические рисунки играются независимо друг от друга, однако каждый из них можно выделить. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: '  All drinks cost ', ' Все напитки стоят '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'The work has no particular subject.  ', 'Произведение не имеет конкретной темы. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Flotation', 'Флотация '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'the end of the former enslavement of', 'окончание бывшего пребывания в рабстве '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' in the melody.  ', ' в мелодии. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Disdains sacrifice', 'Презирает жертвенность '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "'s", ' '
+Problems:
+ Warning: Leading whitespace differs
+ Warning: Trailing whitespace differs
+
+Problematic pair: "'s squad", ' отряд'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'The music repeats for as long as necessary.  ', 'Музыка может повторяться столько, сколько потребуется. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'I love the raunchy lyrics!', 'Я люблю похотливые тексты!  '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Your name precedes you.  Thank you for all that you have done.  ', 'Ваша слава летит впереди вас. Спасибо за всё, что вы сделали. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Most [C:6:0:0]Workshops[C:7:0:0] require building material, such as [C:6:0:1]Wood[C:7:0:0] or [C:6:0:1]Boulders[C:7:0:0].  ', 'Для постройки большинства [C:6:0:0]мастерских[C:7:0:0] требуются строительные материалы, такие как [C:6:0:1]дерево[C:7:0:0] или [C:6:0:1]камень[C:7:0:0]. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'I defeated ', ' Я побеждён '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: '  The plan failed.', ' План не сработал.'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'stopped being the master of', 'перестал быть мастером '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'A few separate groups were organized.  ', 'Образовалось несколько отдельных групп. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ', a talented commander', ' - талантливый командир'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: ', authored by ', ' за авторством '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: '  I hope you find what you are seeking here.', ' Надеюсь, вы найдёте то, что ищете.'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'The ', ' '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: '  The plan worked.', ' План сработал.'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'the Bond', 'Связь '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Fishing Area', 'Место для рыбалки '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Sleep/barracks at need', 'Сон в казарме при необходимости '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Most objects that are placed, like [C:6:0:1]Doors[C:7:0:0] and [C:6:0:1]Furniture[C:7:0:0], must first be built in a [C:6:0:0]Workshop[C:7:0:0].  ', 'Большинство размещаемых объектов, например [C:6:0:1]Двери[C:7:0:0] и [C:6:0:1]Мебель[C:7:0:0], должны быть сначала изготовлены в [C:6:0:0]Мастерской[C:7:0:0]. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "  I've boldly searched ", ' Я смело искал '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'themselves', ' '
+Problems:
+ Warning: Leading whitespace differs
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' bells.  ', ' колокольчики. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' to oust ', ', чтобы изгнать '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'n exceptional', ' необыкновенное'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: "'s withdrawal from ", ' выход из '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: "'s flight", ' полёт'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: '[B]The rhythm system is fundamentally polyrhythmic.  There are always multiple rhythm lines, and each of their bars is played over the same period of time, regardless of the number of beats.  The rhythm lines are thought of as one, without a primary-subordinate relationship, though individual lines can be named.  ', '[B]Основа ритмической системы полиритмическая. Используются разнообразные ритмические рисунки, и каждый из тактов играется за тот же самый промежуток времени, независимо от числа долей. Ритмические рисунки играются независимо друг от друга, однако каждый из них можно выделить. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Squad Defend Burrow', 'Отряд защищает нору '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' of', ' '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ', where 1 is the tonic, O marks the octave and x marks other notes.  ', ', где 1 - это тоника, O отмечает октаву, а x отмечает ноты. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'The patterns are to be played in the same beat, allowing one to repeat before the other is concluded.  ', 'Узоры должны играться в том же самом ударе, позволяя  повторяться, прежде чем другие будут завершены. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' syllables.  ', ' слоги. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' notes dividing the octave.  ', ' ноты делят октаву. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' including ', ', включая '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'the peace-making of', 'миротворчество '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' to find ', ', чтобы найти '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'I love light poetry.', 'Я люблю лёгкую поэзию. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'a multitude of', 'множество '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' in', ' в '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: '     --> Vulnerable to stress', '         -> Подвержен стрессу'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'stopped being the parent of', 'перестал быть родителем '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'In memory of', 'В память о '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'no slabs engraved', 'нет плит с гравировкой '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: '  The largest of these is ', ' Крупнейшим из них является '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: ' true name.  The location of this place is well-known, but none have penetrated its secrets.  If the true name of the monster can be uncovered, you might be able to end this terror forever.', '. Точное место хорошо известно, но никто не смог проникнуть в его секреты.  Если вы сможете узнать истинное имя монстра, вы сможете прекратить этот ужас навсегда.'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: ' to yield in combat.  If the conflict has not reached a No Quarter state, your opponent should stand down.  ', ' уступать в бою. Если конфликт не перешел в состояние <<без четверти>>, ваш противник должен отступить. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' is one of the fundamental dance positions.  ', ' одна из основных позиций танца. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'the termination of', 'прекращение '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'The tonic note is a fixed tone passed from teacher to student.  ', 'Тоническая нота - это фиксированный тон, передаваемый от учителя к ученику. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' which uses a ', ', который использует '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'Continue moving in the same direction to build up speed.  If you or your mount are moving quickly, your attacks gain velocity.  ', 'Продолжайте двигаться в одном направлении, чтобы наращивать скорость.  Если вы или ваш скакун движетесь быстро, ваши атаки получают дополнительную силу за счёт скорости и инерции. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Frets on the neck allow the musician to alter the pitch.  ', 'Лады на грифе позволяют музыканту изменять тон. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "'s foundation", ' основание'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: ' which permeates ', ', которая пронизывает '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'the end of the former imprisonment of', 'окончание бывшего тюремного заключения '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'strike', 'бьёте '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'the end of the master-apprentice of', 'конец ученичества '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'towering', ' возвышающийся'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'The rules of the form are applied by choreographers to produce individual dances which can be performed.  ', 'Правила этой формы применяются хореографами для создания отдельных танцев, которые могут быть исполнены. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: '  All drinks are free, of course!', ' Конечно же, все напитки бесплатны!'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: '       --> Swayed by emotions', '             -> Эмоциональный'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'All of the pipes are flue pipes.  ', 'Все трубки являются лабиальными. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Okay', ' ОК'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: ' that occurs in the myths of ', ', упоминается в мифах '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'eating without dining room', 'ест без столовой '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: '    --> Tolerates differences', '          -> Уважает различия'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'Every note is named.  ', 'Каждая нота имеет имя. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "'s annoyed", ' раздражён'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: '                 --> Vengeful', '             -> Мстительность'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'failed mood', 'подавленный дух '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Surveying and War', 'Геодезия и война '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'The musician cannot control the volume.  ', 'Музыкант не может управлять громкостью. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Minecart routes', 'Маршруты вагонеток '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: '! marks the primary accent, ', '! отмечает основное ударение,  '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'This is the performance menu.  Here you can initiate a poetry recital, tell a story, dance, sing, or play a musical instrument.  ', 'Это меню представления.  Здесь вы можете начать читать стихи, рассказывать истории, танцевать, петь или играть на музыкальном инструменте. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'As stated above, they are to be played in polymeter.  ', 'Как сказано выше, они должны играться в полиметре. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' pipes.  ', ' трубок. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Make sure your parameters and presets offer enough low-to-mid savagery, evil/good appropriate, biome appropriate squares to establish sites.  ', 'Убедитесь, что создаётся достаточно клеток с низкой или средней суровостью природы, подходящих злу/добру, биомам для образования мест. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Pet owner', 'Владелец домашнего животного '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: '  I require it as a symbol of the ', ' Я требую это как символ '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'The form guides musicians during improvised performances.  ', 'Форма направляет музыкантов во время импровизированных выступлений. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' but', ', но'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'I love the ribald lyrics of the accompaniment.', 'Я люблю грубую лирику в аккомпанементах.  '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Cage Trap', 'Ловушка-клетка '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Only one pitch is ever played at a time in this passage.  ', 'За все время пассажа звучат ноты одного и того же тона. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' of the skins of', ' из кожи '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'be made with a light touch', 'выполнить легким прикосновением '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' body when ', ', когда '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'play rapid runs', 'играть быстрые ходы '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: '  Let some days pass.', ' Пусть пройдет несколько дней.'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'Once a strike hits, the materials and velocity are used to determine the damage.  ', 'Урон определяется по материалам и скорости удара. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Express horror at the gift', 'Выразить ужас от подарка '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'a party to a debate', 'участника дискуссии '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "'s offer of tribute", ' предложение дани'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'Second Adjective', '2ое прилаг.     '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: " to view your character's status.  This can be used to view your injuries, skills and needs.", ', чтобы просмотреть статус вашего персонажа.  Так вы можете просмотреть раны, способности и потребности.'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: ' in order to be brought to safety', ', чтобы отвести в безопасное место'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: "If you have very few biome types and are placing good or evil regions, they'll often crowd out the civilizations as well.  ", 'Если у вас очень мало типов биомов, и они заняты добрыми или злыми регионами, они также будут часто вытеснять цивилизации. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'become louder and louder', 'становится всё громче и громче '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "'s trying to remember something, ", ' пытается вспомнить что-то, '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: "'s Forge", ' Кузница'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'became romantically involved with', 'влюбился в '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Hair/wool', 'Волосы/шерсть '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Bonds', 'Узы '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'stopped being the apprentice of', 'перестал быть учеником '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Chords are packed close together in dense clusters in this passage.  ', 'В этом пассаже аккорды идут один за другим плотными рядами. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' to help rescue ', ', чтобы помочь спасти '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'to select which of these bells are struck.  ', 'чтобы выбрать, какой из этих колокольчиков нужно ударить. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "somebody's death", 'чья то смерть '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Now that you have a [C:6:0:1]Bed[C:7:0:0] you can place in it the fortress.  ', 'Теперь, когда у вас есть [C:6:0:1]кровать[C:7:0:0], вы можете разместить ее в крепости. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "'s destruction", ' разрушении'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'Other skills', 'Другие навыки '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'stopped being the child of', 'перестал быть ребёнком '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'a telling of', 'рассказывал про '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Exported Wealth:', 'Экспортировано: '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' register.  ', ' регистре. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' need to match perfectly.  ', ' должна идеально совпадать. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: '.  You are expecting a supply caravan just before winter entombs you, but it is Spring now.  Enough time to delve secure lodgings, ere the ', ' необходимыми инструментами.  Сейчас только весна, и караван с припасами ожидается незадолго до наступления зимних холодов.  У вас достаточно времени, чтобы обустроить безопасное жильё, пока '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'Legendary bully', 'Легендарный хулиган '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: '               --> Altruistic', '                 -> Альтруист'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'was sired by', 'был рождён '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "In the beginning, you'll probably find it populated with a variety of rumors and knowledge known to everybody from your home.  This could include some opportunities for adventure.  ", 'В начале вы найдете в нём слухи и информацию, известных всем в вашем доме.  Но может попасться и полезная для приключения информация. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' occasionally struck.  ', ' случайные удары. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "Skill and item quality can help with this, but sometimes it's just not possible to damage a target material with a weaker material.  ", 'Навык и качество предмета могут помочь, но иногда просто невозможно нанести заметный урон цели слабыми материалами. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ', an ancient and horrible demon escaped from the underworld before the dawn of time', ' - древний и ужасающий демон сбежал из подземного мира до начала времен'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: '  The presence of your ruler has attracted great riches.', ' Присутствие вашего правителя привлекло великие богатства.'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'lost the worship of', 'потерял поклонение '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'You', 'Вы '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: '  Not that it matters, as ', ' Это не так важно, как '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'A ', ' '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: '  It ended at ', ' Оно закончилось в '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'It was', 'Это было '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "'s greeting somebody", ' кого-то приветствует'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'was no longer imprisoned by', 'освобождён из заключения '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' to interact.', ', чтобы взаимозействовать.'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: ' of blood', ' крови '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Make sure your parameters and presets can support mid-elevation, mid-to-high rainfall, low drainage, non-freezing areas.  ', 'Убедитесь, что поддерживаются средние высоты, среднее или большое количество осадков, низкий дренаж, незамерзающие области. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'is very curious, sometimes to ', 'выделяется изрядной любознательностью,  '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' is one of the fundamental dance moves.  ', ' одно из основных движений танца. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'You can grab creatures with your grasps and limbs, and both the target and attacking part determine which wrestling moves are available.  ', 'Вы можете схватить существ своими захватами и конечностями, и как атакующая, так и целевая части тела определяют, какие приёмы борьбы доступны. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'animation of', 'оживление '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'The strings are tied from the top of the neck down over the body and', 'Струны натянуты от верха грифа вниз через корпус и '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "'s harassment", ' домогательство'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'ceased being the master of', 'перестал быть мастером '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "  I'd watch out for them.  ", ' Я прослежу за ними. '
+Problems:
+ Warning: Leading whitespace differs
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'of the ', ' '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'the', ' '
+Problems:
+ Warning: Leading whitespace differs
+ Warning: Trailing whitespace differs
+
+Problematic pair: '  Let another day pass.', ' Пусть пройдет еще день.'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'Tuning is accomplished by pegs.  ', 'Настройка выполняется при помощи колков. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'wood graphics', 'графика дерева '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Cupidity', ' скупости'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'Accepting tribute', 'Взимаемая дань '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'There is a random element to outcomes and some body parts will be easier or harder to hit from moment to moment.  ', 'Всегда присутствует элемент случайности, и в некоторые части тела иногда будет легче или труднее попасть. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'n exceptionally designed', ' необыкновенного исполнения'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: "'s thinking hard", ' в глубокой задумчивости'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'I love the reflective lyrics of the accompaniment.', 'Я люблю эту рефлексивную лирику аккомпанемента. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'the defenders had a slight positional advantage', 'защитники имели позиционное преимущество '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "Couldn't the lyrics of the accompaniment be a bit more somber?", 'Может тут лирика должна быть мрачной? '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: '  Subject naively complied.', ' Субъект наивно подчинился.'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: ' the fundamental dance position.  ', ' основная позиция танца. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'The tonic note is fixed only at the time of performance.  ', 'Тональность фиксирована на всем протяжении выступления. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'stopped being the owner of', 'перестал быть владельцем '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'moved out of', 'переехал из '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' animal trap', ' ловушку для животных '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Unless you are very skilled, you should not attempt to wrestle larger creatures, and you should try to avoid being grabbed by them.  ', 'Если вы не очень опытны, не пытайтесь бороться с большими существами и старайтесь избегать ситуаций, когда они могут схватить вас. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'the new desire of', 'новое желание о '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' was enslaved by', ' был порабощён '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'I love the light lyrics of the accompaniment.', 'Я люблю лёгкую лирику в аккомпониментах. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'was once', 'был когда-то '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "  I've searched nearly the whole world over.", ' Я обыскал почти весь мир.'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'Done', ' ОК'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'the end of the companionship of', 'конец сотрудничества '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Continue active game', '   Продолжить игру'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'a mercenary for', 'наёмником '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'These lyrics are too breezy.', 'Эта лирика слишком занудная. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'the next.  [C:2:0:1]Click[C:7:0:0] the surface, [C:2:0:1]move the camera down one level[C:7:0:0], and [C:2:0:1]click[C:7:0:0] the underground.  Reversing the ', '[C:2:0:1]Кликните[C:7:0:0] на поверхности, [C:2:0:1]переместите камеру на один уровень вниз[C:7:0:0] и [C:2:0:1]кликните[C:7:0:0] под землей.  '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'the lair of', 'логово '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Slayer of', 'Убийца '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Greetings.  The ', 'Приветствуем.  '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'began traveling with', 'начал путешествие вместе с '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Just reunited after a long journey, you are together with your companions again.  ', 'После долгого путешествия вы воссоединились со своими спутниками. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'perform expressively', 'выполнять экспрессивно '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' to be mastered.  ', ' должно быть освоено. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: '  I rule ', ' Я управляю '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'perform sweetly', 'выполнять сладостно '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'You can climb trees.  First you must establish a hold with a free grasp.  Then you can continue to move up into the air, while maintaining a hold on an adjacent tile.  ', 'Вы можете взбираться на деревья.  Сначала нужно схватиться свободной рукой.  После этого можно продолжить движение вверх, удерживая захват на соседней клетке. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'the fall of', 'падение '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'into', 'в '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Body parts', 'Части тела '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "  I'll show you calm!", ' Я тебя сейчас успокою!'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: ' to view the message log.', ', чтобы просмотреть журнал сообщений.'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'This passage is richly layered with full chords making use of the available range.  ', 'Этот пассаж богат полными аккордами, использующими весь доступный диапазон. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' appears unconvinced.', ', похоже, не соглашается.'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: ' notes spaced evenly throughout the octave.  ', ' ноты равномерно распределены по октаве '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'her', 'её '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: '   Events: ', '  События: '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: "'s refusal of ", ' отказ от '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'the loss of heroic status of', 'потеря героического статуса '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "  I've already searched in ", ' Я уже искал в '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'lost faith in', 'потеряли веру в '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'cooking', ' готовят'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'more disdainful', 'более презрительный '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'for', 'для '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'is the symbol of', '- символ '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: '  The task is accomplished.', ' Задание выполнено.'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'Assign a trainer to this creature.', 'Назначить этому существу дрессировщика. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' being abandoned', ' был не выполнен '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'The rules of the form are applied by composers to produce individual pieces of music which can be performed.  ', 'Правила этой формы применяются композиторами для создания отдельных музыкальных композиций, которые могут быть исполнены. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' string by stopping it against the body.  ', ' струны, останавливая её напротив звуковой коробки. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: '  Your status as a middling land has attracted more trade than usual.', ' Ваш статус средних земель привлёк больше торговли, чем обычно.'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'the ', ' '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'compelled the creation of', 'настоял на создании '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: '  Best keep your head down.', ' Лучше пригните голову.'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'Attacks target specific body parts and have various modifiers.  You will select these in the subsequent menus.  ', 'Атаки направляются на конкретные части тела и имеют различные модификаторы.  Вы будете выбирать их в следующих меню. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'A legend?  Here?  I can scarcely believe it.  ', 'Легенда? Здесь? Невероятно! '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: '  Knowing no mercy, ', ' Не зная жалости, '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: "'s thinking hard, ", ' глубоко задумался, '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: ' to offer condolences', ', чтобы высказать соболезнования'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'Given name', 'Указанное имя '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'with a touch of', 'с оттенком '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' timbre.  ', ' тембр. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: '  The negotiation was doomed to failure while the morale of the invaders sieging ', ' Переговоры были обречены на провал, пока боевой дух осаждающих захватчиков '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: '   --> Inclined to create art', '       -> Склонен к искусству'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: "Relative body size is the most important determiner of wrestling outcomes.  A character's wrestling skill is also important.  ", 'Относительный размер тела - это самый важный фактор, определяющий исход борьбы.  Но навык борьбы тоже важен. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'horn.  ', 'рог. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' entitled ', ', озаглавленный как '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'construction of a gruesome sculpture from', 'ваяние ужасной скульптуры из '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'attack on', 'нападение на '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "'s march", ' марш'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: "'s exasperated", ' раздражён'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: ' tangled up.', '.'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: ' section is distinct.  ', ' секция различается. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'The view will be dark underground until you begin mining.  You can move the camera to the surface with the surface button (highlighted.)  The ', 'Пока вы не начнете добычу полезных ископаемых, вид под землей будет затемнен.  Вы можете переместить камеру на поверхность с помощью кнопки "поверхность" (выделена).  '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: '  Let a week pass.', ' Пусть пройдет неделя.'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: '  I am sort of confused.', ' Я немного запутался.'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'as a former mercenary of', 'как бывший наёмник '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'sing', ' поёте'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'Add', ' +'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'The voice uses its entire range.  ', 'Используется весь диапазон голоса. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'You also have needs according to your personality as seen in character creation and on your character sheet.  ', 'Также у вас есть потребности, свойственные вашей личности, которые были указаны при создании персонажа.  Их можно изучить в его описании. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ', a performance troupe, is visiting.', ' труппа прибыла.'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: "'s speaking to somebody", ' говорит с кем-то'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: '  This conversation is over.', ' Разговор окончен.'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'forced to drink ichorous water', ' приходилось пить воду с ихором'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: "'s offer of peace", ' предложение мира'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'The beat is stressed as follows:', 'Сильная доля обозначена следующим образом: '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: " to continue an active conversation.  People can share troubles they'd like your help with, and you can also trade with shopkeepers or barter with most others.  ", ', чтобы продолжить начатый диалог.  Собеседники могут делиться проблемами, с которыми вы можете помочь, также можно торговать с продавцами или обмениваться с другими разумными существами.  '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'a performance of', 'выступление '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: '  It is the symbol of the ', ' это символ '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: "This is your adventurer's log.  It functions as an encyclopedia of your known world, and also keeps track of important agreements, such as quests.  ", 'Это ваш журнал искателя приключений. Он служит энциклопедией известного вам мира, а также отслеживает важные соглашения, например, задания. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "as you don't leave the premises.  Then select the items you'd like to trade, and see if you're successful.  The trader might ", 'до того как покинете помещение.  После этого выберите предметы которые вы хотите купить, и проверьте, насколько торговля успешна.  '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "'s thinking", ' думает'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'In tactical mode, you can control every party member manually if you wish, allow you to coordinate movements and attack with more precision.  ', 'В тактическом режиме вы можете управлять каждым членом отряда вручную, это позволяет лучше координировать движения и атаки. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: '                   --> Greedy', '                  -> Жадность'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'I put a piece on display.', 'Я выставляю экспонат на витрину. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "'s speaking", ' разговаривает'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'It is an honor.  ', 'Это честь для меня. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' in the counterpoint melody.  ', ' в контрапункте '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: '     --> Inclined to abstract', '      -> Склонен к абстракции'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: ' to view and interact with your worn and carried items.  ', ', чтобы просмотреть и взаимодействовать с надетыми или переносимыми вещами.  '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'Preparing graphics...  ', 'Подготовка графики... '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'One group organized itself.  ', 'Одна группа образовалась сама. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' has been partially butchered.  ', ' был частично разделан. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Processing plants...', 'Обработка растений... '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' percussion instrument.  ', ' ударный инструмент '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'an', ' '
+Problems:
+ Warning: Leading whitespace differs
+ Warning: Trailing whitespace differs
+
+Problematic pair: "You can also set whether a party member will be controlled manually during tactical mode, or whether they'll be controlled by the computer.  ", 'Вы также можете установить, будет ли член отряда управляться вручную в тактическом режиме или управляться компьютером. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Sickly', 'Болезненный '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'escaped from the slavery of', 'бежал из рабства '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' but make nothing of note.', ', но ничего не получается.'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'a performance tour', ' тур'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'Embarrassed', 'Смущённый '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'There are several ways to mine.  Stairwells (selected) start at one elevation and are completed at ', 'Есть несколько способов раскопок.  Лестничные шахты (выбрано) начинаются на одном уровне и завершаются на другом.  '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Dig a rectangle underground big enough for a large [C:6:0:0]Stockpile[C:7:0:0] and some [C:6:0:0]Workshops[C:7:0:0].  ', 'Выкопайте под землей прямоугольник для просторного [C:6:0:0]Склада[C:7:0:0] и нескольких [C:6:0:0]Мастерских[C:7:0:0]. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Chords, seldom-used, are sparse -- intervals and single pitches are favored.  ', 'Аккорды используются редко -- чаще используются простые созвучия и одиночные ноты. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' now.', '.'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'If you have multiple party members, your chances of being ambushed will be greatly reduced.  ', 'Если у вас несколько спутников, ваши шансы попасть в засаду будут заметно ниже. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Acknowledge lack of pessimism', 'Признать недостаток пессимизма '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: '       --> Sense of gratitude', '             -> Благодарность'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'more love-prone', 'более любвиобильный '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'If unpaused, your workers should start unloading the wagon into the [C:6:0:0]Stockpile[C:7:0:0].  ', 'Если игра не на паузе, рабочие начнут разгружать вещи из повозки на [C:6:0:0]Склад[C:7:0:0]. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ', the performance troupe, has arrived.', ' труппа прибыла.'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'ended the romantic relationship with', 'прекратил романтические отношения с '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: '                     --> Vain', '                 -> Тщеславие'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: '  Other arms may not cut so deeply.', ' Другое оружие не может резать так глубоко.'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'became the parent of', 'стал родителем '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'the end of the membership of', 'окончание членства '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'participating in ', 'участвует в  '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' is', ' '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Greed', ' жадности'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'Legendary killer', 'Легендарный убийца '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' to conclude the transaction.', ', чтобы завершить сделку.'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'What would you like to name this manual', 'Как назвать это сохранение?  '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'as a former member of', 'как бывший член '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' of the music.  ', ' музыки. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'the removal of', 'удаление '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Sleep/barracks at will', 'Сон в казарме по желанию '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Never more than an interval sounds at once.  ', 'Одновременно звучат только простые созвучия. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Done editing', ' Завершить'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: "'s reclamation", ' восстановление'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: ' notes.  ', ' ноты. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Must the lyrics of the accompaniment be so off-putting?', 'Разве лирика к месту тут? '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'tribute delivery', 'доставка подношения '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: '  [You receive a detailed description.]', ' [Вы получили детальное описание.]'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: ' Old', ' '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'horrible mutilation of', 'ужасные увечья '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'the ghost of my spouse', 'призрак моего супруга/супруги  '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'the new dream of', 'новая мечта о '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'I hate the self-absorbed lyrics of the accompaniment.', 'Я ненавижу ужасную лирику в аккомпанементах.  '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'construction of a grisly mound from', 'насыпание ужасного кургана из '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Bad script! #1', 'неверный сценарий '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' gladly not of the living.', ', к счастью, нет среди живых.'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: "'s thinking, ", ' думает, '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'The instrument has both single reed and free reed pipes.  ', 'Инструмент имеет как одинарную трость, так и свободные трубки с язычками. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: "If you have some [C:6:0:1]Wood[C:7:0:0] stockpiled, you'll be able to place a [C:6:0:0]Carpenter's Workshop[C:7:0:0].  ", 'Если у вас есть [C:6:0:1]Древесина[C:7:0:0], вы сможете построить [C:6:0:0]Мастерскую плотника[C:7:0:0]. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'Flux stone layer', 'Слой флюса      '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: '  It should be brought to ', ' Это должно быть доведено до '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'as the owner of', 'как владелец '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: '  The seat of ', ' Место '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'struck.  ', 'ударить. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'with that community.  For instance, you could rescue a kidnapped child or slay a dragon in order to be recognized as a hero.  ', 'репутацию в местном сообществе.  Например, вы можете спасти похищенного ребенка или убить дракона, и стать местным героем. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' is a welcome sight. ', '. Хотя это мрачное напоминание о предстоящих зимних трудностях, все равно караван - это притягательное зрелище. '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 's provide', ' позволяют'
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'the residence of', 'резиденция '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'High savagery (66+) blocks civilization placement -- make sure your parameters and presets offer at least small pockets of low-to-mid savagery areas.  ', 'Высокая суровость природы (66+) мешает размещению цивилизаций - убедитесь,что ваши параметры и предустановки оставляют очаги с низкой или средней суровостью природы. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' shares the same rhyme.  ', ' использует ту же самую рифму. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: 'well-', 'хорошо '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: ' melody pipe attached to the bag.  ', ' мелодические трубки прикреплены к мешку. '
+Problems:
+ Warning: Trailing whitespace differs
+
+Problematic pair: '  I hear ', ' Я слышу '
+Problems:
+ Warning: Leading whitespace differs
+
+Problematic pair: 'What is this?  ', 'Что это? '
+Problems:
+ Warning: Trailing whitespace differs
