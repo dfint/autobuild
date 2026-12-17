@@ -103,6 +103,11 @@
             "encoding": "cp850"
         },
         {
+            "name": "Swedish",
+            "code": "sv",
+            "encoding": "cp437"
+        },
+        {
             "name": "Turkish",
             "code": "tr",
             "encoding": "cp857"
